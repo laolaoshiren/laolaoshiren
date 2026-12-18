@@ -111,7 +111,7 @@
 
     <text x="22" y="124" class="mono" font-size="12.5" fill="#0284c7">contrib</text>
     <text x="108" y="124" class="mono" font-size="12.5" fill="#64748b">→</text>
-    <text x="130" y="124" class="mono" font-size="12.5" font-weight="700" fill="#6d28d9">3,886</text>
+    <text x="130" y="124" class="mono" font-size="12.5" font-weight="700" fill="#6d28d9">3,885</text>
     <text x="210" y="124" class="sans" font-size="12" fill="#64748b">近一年贡献</text>
 
     <text x="22" y="152" class="mono" font-size="12.5" fill="#0284c7">focus</text>
