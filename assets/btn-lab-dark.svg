@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 44" width="196" height="44" role="img" aria-label="老实人实验室">
+  <defs>
+    <linearGradient id="btn-lab-dark-bg" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#6d28d9"/><stop offset="100%" stop-color="#0284c7"/></linearGradient>
+    <style>
+.sans { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; }
+.mono { font-family: "JetBrains Mono", "Cascadia Code", "Fira Code", Consolas, "SFMono-Regular", monospace; }
+</style>
+  </defs>
+  <rect x="1" y="1" width="194" height="42" rx="12" fill="url(#btn-lab-dark-bg)" stroke="#8b5cf6" stroke-width="1.2"/>
+  <g transform="translate(41.6, 13)">
+    <circle cx="9" cy="9" r="6.8" fill="none" stroke="#e0e7ff" stroke-width="1.5"/><path d="M2.5 9h13M9 2.2c2.1 2 2.1 11.6 0 13.6M9 2.2c-2.1 2-2.1 11.6 0 13.6" fill="none" stroke="#e0e7ff" stroke-width="1.35"/>
+  </g>
+  <text x="66.6" y="27" class="sans" font-size="14.5" font-weight="600" fill="#ffffff">老实人实验室</text>
+</svg>

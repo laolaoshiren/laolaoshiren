@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 44" width="196" height="44" role="img" aria-label="Skills 中文精选">
+  <defs>
+    
+    <style>
+.sans { font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif; }
+.mono { font-family: "JetBrains Mono", "Cascadia Code", "Fira Code", Consolas, "SFMono-Regular", monospace; }
+</style>
+  </defs>
+  <rect x="1" y="1" width="194" height="42" rx="12" fill="#11192c" stroke="#2c3b57" stroke-width="1.2"/>
+  <g transform="translate(33.7, 13)">
+    <path d="M9 2.5L2.5 6l6.5 3.5L15.5 6 9 2.5z" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linejoin="round"/><path d="M2.5 9.5L9 13l6.5-3.5M2.5 12.8L9 16.2l6.5-3.4" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="58.7" y="27" class="sans" font-size="14.5" font-weight="600" fill="#e2e8f0">Skills 中文精选</text>
+</svg>

@@ -1,113 +1,91 @@
 <div align="center">
-  
-  <!-- 动态标题 -->
-  <img src="https://readme-typing-svg.herokuapp.com/?lines=console.log(%22Hello%2C%20World!%22);老实人祝您今天愉快!&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22">
-  
-  <!-- 分割线 -->
-  <p align="center">
-    <a href="https://github.com/laolaoshiren"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="Github"></a>
-    <img src="https://img.shields.io/badge/全栈工程师-brightgreen?style=for-the-badge" alt="全栈工程师">
-    <img src="https://img.shields.io/badge/架构师-red?style=for-the-badge" alt="架构师">
-    <img src="https://img.shields.io/badge/AI工程师-blue?style=for-the-badge" alt="AI工程师">
-  </p>
-</div>
 
-## 🧙‍♂️ 关于我 | About Me
+<a href="https://www.bt199.com/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+    <img alt="老实人实验室 · laolaoshiren" src="assets/hero-dark.svg" width="100%" />
+  </picture>
+</a>
 
-<img align="right" width="250" src="https://cdn.jsdelivr.net/gh/sun0225SUN/sun0225SUN/assets/images/coding.gif" />
+<br />
 
-- 🎯 全栈架构师，专注 AI 基础设施与 Agent 系统
-- 🚀 深耕 LLM 应用、RAG 架构、模型推理优化
-- 🎨 代码就是艺术，bug 都被我优雅处理
-- 🌱 深度思考者，技术布道师
-- 🎸 除了编程，我还是个艺术家
-- 💫 座右铭：这个世界需要更多优雅的代码
-
-## 🛠️ 技术栈 | Tech Stack
-
-> 所有技术都是我的玩具，没有我不会的，只有我还没玩的 🎮
-
-### 👨‍💻 编程语言
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-神级-f7df1e?style=for-the-badge&logo=javascript&logoColor=f7df1e"/>
-  <img src="https://img.shields.io/badge/TypeScript-大师-007acc?style=for-the-badge&logo=typescript&logoColor=007acc"/>
-  <img src="https://img.shields.io/badge/Python-精通-3776ab?style=for-the-badge&logo=python&logoColor=3776ab"/>
-  <img src="https://img.shields.io/badge/Java-登峰造极-007396?style=for-the-badge&logo=java&logoColor=007396"/>
-  <img src="https://img.shields.io/badge/Go-出神入化-00add8?style=for-the-badge&logo=go&logoColor=00add8"/>
-  <img src="https://img.shields.io/badge/Rust-新宠-de2821?style=for-the-badge&logo=rust&logoColor=white"/>
+<p align="center">
+  <a href="https://www.bt199.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-lab-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-lab-light.svg" /><img alt="老实人实验室" src="assets/btn-lab-dark.svg" height="40" /></picture></a>&nbsp;&nbsp;<a href="https://claude-skills.bt199.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-skills-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-skills-light.svg" /><img alt="Skills 中文精选" src="assets/btn-skills-dark.svg" height="40" /></picture></a>&nbsp;&nbsp;<a href="https://aihot.bt199.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-aihot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-aihot-light.svg" /><img alt="AI 热榜" src="assets/btn-aihot-dark.svg" height="40" /></picture></a>&nbsp;&nbsp;<a href="https://github.com/laolaoshiren?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-repos-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/btn-repos-light.svg" /><img alt="全部仓库" src="assets/btn-repos-dark.svg" height="40" /></picture></a>
 </p>
 
-### 🤖 AI / 大模型
-<p>
-  <img src="https://img.shields.io/badge/PyTorch-炼丹利器-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Transformers-HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
-  <img src="https://img.shields.io/badge/LangChain-链式思维-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/vLLM-推理优化-000000?style=for-the-badge&logoColor=58A6FF"/>
-  <img src="https://img.shields.io/badge/DSPy-声明式AI-00D9FF?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Llama.cpp-本地推理-8957e5?style=for-the-badge"/>
-</p>
-
-### 🎨 前端开发
-<p>
-  <img src="https://img.shields.io/badge/React-宗师-61dafb?style=for-the-badge&logo=react&logoColor=61dafb"/>
-  <img src="https://img.shields.io/badge/Vue.js-大师-4fc08d?style=for-the-badge&logo=vue.js&logoColor=4fc08d"/>
-  <img src="https://img.shields.io/badge/Angular-精通-dd0031?style=for-the-badge&logo=angular&logoColor=dd0031"/>
-  <img src="https://img.shields.io/badge/Next.js-登峰造极-000000?style=for-the-badge&logo=next.js&logoColor=white"/>
-</p>
-
-### 🎯 后端开发
-<p>
-  <img src="https://img.shields.io/badge/Node.js-宗师-339933?style=for-the-badge&logo=node.js&logoColor=339933"/>
-  <img src="https://img.shields.io/badge/Spring-大师-6db33f?style=for-the-badge&logo=spring&logoColor=6db33f"/>
-  <img src="https://img.shields.io/badge/Django-精通-092e20?style=for-the-badge&logo=django&logoColor=092e20"/>
-  <img src="https://img.shields.io/badge/FastAPI-闪电-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
-</p>
-
-### ☁️ 云技术
-<p>
-  <img src="https://img.shields.io/badge/AWS-架构师认证-232f3e?style=for-the-badge&logo=amazon-aws&logoColor=232f3e"/>
-  <img src="https://img.shields.io/badge/Docker-容器专家-2496ed?style=for-the-badge&logo=docker&logoColor=2496ed"/>
-  <img src="https://img.shields.io/badge/Kubernetes-编排大师-326ce5?style=for-the-badge&logo=kubernetes&logoColor=326ce5"/>
-  <img src="https://img.shields.io/badge/Cloudflare-边缘计算-F38020?style=for-the-badge&logo=cloudflare&logoColor=white"/>
-</p>
-
-## 📊 GitHub 统计 | Statistics
-
-<div align="center">
-  <img height="137px" src="https://github-readme-stats.vercel.app/api?username=laolaoshiren&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&line_height=21&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite&locale=cn" />
-  <img height="137px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=laolaoshiren&hide_title=true&hide_border=true&layout=compact&bg_color=0,73FA79,73FDFF,D783FF&theme=graywhite&locale=cn" />
-</div>
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=laolaoshiren&theme=gruvbox&row=1&column=7&no-frame=true&no-bg=true" />
-</div>
-
-## 🎯 2026 目标 | Goals
-
-> 目标就是用 AI 征服世界 🌍
-
-- 🚀 深耕 Agent 架构，打造可落地的 Multi-Agent 系统
-- 🎯 探索 RAG + Fine-tuning 最佳实践，提升模型推理能力
-- 📚 构建 AI 工具链生态，让 AI 开发更高效
-- 🎤 在技术社区分享 AI 基础设施实战经验
-- 🌱 推动 MCP 协议标准化，打通 AI 工具互联
-
-## 🎉 个人成就 | Achievements
-
-- 🏆 年度最佳技术专家
-- 🎖️ 技术创新先锋
-- 🏅 开源项目贡献王
-- 👑 技术社区意见领袖
-- 🎓 多个技术领域认证专家
-
-## 📫 联系我 | Contact Me
-
-> 欢迎交流技术，探讨人生 🤝
-
-<div align="center">
-  <img src="https://img.shields.io/badge/WeChat-微信-07C160?style=for-the-badge&logo=wechat&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Gmail-邮箱-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Twitter-推特-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white"/>
 </div>
 
 ---
+
+## 👋 关于我
+
+- 🛠️ 平时喜欢折腾些**真正用得上的 AI 小工具和自动化站点**，少堆概念，多做实事
+- 🌱 目前主要在长期维护 **[Skills 中文精选](https://claude-skills.bt199.com/)** 和 **[AI 热榜](https://aihot.bt199.com/)**，其他零碎实验都留在仓库列表里
+- ☕️ 欢迎提 Issue、PR 或交流想法；如果刚好帮到你，欢迎顺手点个 Star
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
+  <img alt="" src="assets/divider-dark.svg" width="100%" />
+</picture>
+
+## ✨ 主要维护
+
+<p align="center">
+  <a href="https://github.com/laolaoshiren/claude-code-skills-zh"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-claude-code-skills-zh-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-claude-code-skills-zh-light.svg" /><img alt="claude-code-skills-zh" src="assets/card-claude-code-skills-zh-dark.svg" width="49%" /></picture></a>&nbsp;<a href="https://github.com/laolaoshiren/ai-hot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-ai-hot-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-ai-hot-light.svg" /><img alt="ai-hot" src="assets/card-ai-hot-dark.svg" width="49%" /></picture></a>
+</p>
+
+<p align="center">
+  <sub>在线直达：<a href="https://claude-skills.bt199.com/">claude-skills.bt199.com</a> · <a href="https://aihot.bt199.com/">aihot.bt199.com</a> · 其余实验见 <a href="https://github.com/laolaoshiren?tab=repositories">全部仓库 ↗</a></sub>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
+  <img alt="" src="assets/divider-dark.svg" width="100%" />
+</picture>
+
+## 📊 活跃与统计
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg" />
+    <img alt="GitHub 实时活跃与统计" src="assets/stats-dark.svg" width="100%" />
+  </picture>
+</div>
+
+<p align="center">
+  <sub>数据与项目卡片由本仓 GitHub Actions 每日自动同步生成，无第三方统计服务依赖</sub>
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
+  <img alt="" src="assets/divider-dark.svg" width="100%" />
+</picture>
+
+## 🧰 常用工具
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-CA8A04?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Cloudflare-EA580C?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+  <img src="https://img.shields.io/badge/Docker-0284C7?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2563EB?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+</p>
+
+<br />
+
+<div align="center">
+  <a href="https://www.bt199.com/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+      <img alt="慢慢打磨，长期维护 · 欢迎 Star、提 Issue 或交流协作" src="assets/footer-dark.svg" width="100%" />
+    </picture>
+  </a>
+</div>
