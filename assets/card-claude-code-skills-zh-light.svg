@@ -38,7 +38,7 @@
 
   <!-- Metric pill top-right -->
   <rect x="447" y="28" width="109" height="28" rx="8" fill="#ffffff" fill-opacity="0.94" stroke="#e2e8f0" stroke-width="1"/>
-  <text x="501.5" y="46.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#d97706">★ 945  ·  ⑂ 122</text>
+  <text x="501.5" y="46.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#d97706">★ 946  ·  ⑂ 122</text>
 
   <!-- Two crisp Chinese description lines -->
   <text x="28" y="102" class="sans" font-size="15.5" font-weight="500" fill="#334155">面向中文开发者的 Claude Code / Codex / Cursor</text>
