@@ -37,8 +37,8 @@
   <text x="84" y="65" class="mono" font-size="21" font-weight="700" fill="#0f172a">ai-hot</text>
 
   <!-- Metric pill top-right -->
-  <rect x="461" y="28" width="95" height="28" rx="8" fill="#ffffff" fill-opacity="0.94" stroke="#e2e8f0" stroke-width="1"/>
-  <text x="508.5" y="46.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#d97706">★ 93  ·  ⑂ 19</text>
+  <rect x="459" y="28" width="97" height="28" rx="8" fill="#ffffff" fill-opacity="0.94" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="507.5" y="46.5" text-anchor="middle" class="mono" font-size="12.5" font-weight="700" fill="#d97706">★ 94  ·  ⑂ 20</text>
 
   <!-- Two crisp Chinese description lines -->
   <text x="28" y="102" class="sans" font-size="15.5" font-weight="500" fill="#334155">面向中文用户的 AI 工具、模型、Agent 与资讯导航</text>
