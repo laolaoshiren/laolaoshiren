@@ -106,12 +106,12 @@
     <text x="22" y="68" class="mono" font-size="12" fill="#94a3b8"># 实时概况</text>
     <text x="22" y="96" class="mono" font-size="12.5" fill="#0284c7">stars</text>
     <text x="108" y="96" class="mono" font-size="12.5" fill="#64748b">→</text>
-    <text x="130" y="96" class="mono" font-size="12.5" font-weight="700" fill="#d97706">1,064</text>
-    <text x="210" y="96" class="mono" font-size="12" fill="#64748b">(152 forks)</text>
+    <text x="130" y="96" class="mono" font-size="12.5" font-weight="700" fill="#d97706">1,065</text>
+    <text x="210" y="96" class="mono" font-size="12" fill="#64748b">(154 forks)</text>
 
     <text x="22" y="124" class="mono" font-size="12.5" fill="#0284c7">contrib</text>
     <text x="108" y="124" class="mono" font-size="12.5" fill="#64748b">→</text>
-    <text x="130" y="124" class="mono" font-size="12.5" font-weight="700" fill="#6d28d9">3,929</text>
+    <text x="130" y="124" class="mono" font-size="12.5" font-weight="700" fill="#6d28d9">3,932</text>
     <text x="210" y="124" class="sans" font-size="12" fill="#64748b">近一年贡献</text>
 
     <text x="22" y="152" class="mono" font-size="12.5" fill="#0284c7">focus</text>
